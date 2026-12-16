@@ -1,0 +1,160 @@
+/* ==========================================================
+   custom.css - Identitas Roti Pagi
+   Dimuat SETELAH styles.css (template Creative) agar warna oranye
+   dan font bawaan template tertimpa tanpa mengubah styles.css.
+   ========================================================== */
+
+/* ---------- 1. Variabel warna dan font ---------- */
+:root {
+    --rp-brown: #6f3f26;
+    --rp-brown-dark: #4a2917;
+    --rp-gold: #e3a64a;
+    --rp-gold-dark: #c98a2b;
+    --rp-cream: #fff4e3;
+
+    --bs-primary: #6f3f26;
+    --bs-primary-rgb: 111, 63, 38;
+    --bs-link-color: #6f3f26;
+    --bs-link-hover-color: #4a2917;
+    --bs-body-font-family: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+
+.bg-cream { background-color: var(--rp-cream); }
+
+/* ---------- 2. Tombol ---------- */
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--rp-brown);
+    --bs-btn-border-color: var(--rp-brown);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--rp-brown-dark);
+    --bs-btn-hover-border-color: var(--rp-brown-dark);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--rp-brown-dark);
+    --bs-btn-active-border-color: var(--rp-brown-dark);
+    --bs-btn-disabled-bg: var(--rp-brown);
+    --bs-btn-disabled-border-color: var(--rp-brown);
+}
+
+.btn-gold {
+    --bs-btn-color: var(--rp-brown-dark);
+    --bs-btn-bg: var(--rp-gold);
+    --bs-btn-border-color: var(--rp-gold);
+    --bs-btn-hover-color: var(--rp-brown-dark);
+    --bs-btn-hover-bg: #efba6b;
+    --bs-btn-hover-border-color: #efba6b;
+    --bs-btn-active-color: var(--rp-brown-dark);
+    --bs-btn-active-bg: #efba6b;
+    --bs-btn-active-border-color: #efba6b;
+}
+
+hr.divider { background-color: var(--rp-gold); }
+hr.divider-light { background-color: var(--rp-gold); }
+
+/* ---------- 3. Navbar ---------- */
+#mainNav .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.4rem;
+}
+#mainNav .navbar-nav .nav-item .nav-link {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+/* tampilan mobile dan saat navbar sudah putih */
+#mainNav .navbar-nav .nav-item .nav-link:hover,
+#mainNav .navbar-nav .nav-item .nav-link:active { color: var(--rp-gold-dark); }
+#mainNav .navbar-nav .nav-item .nav-link.active { color: var(--rp-gold-dark) !important; }
+@media (min-width: 992px) {
+    /* navbar transparan di atas jumbotron */
+    #mainNav .navbar-nav .nav-item .nav-link:hover { color: #fff; }
+    #mainNav .navbar-nav .nav-item .nav-link.active { color: var(--rp-gold) !important; }
+    /* navbar putih setelah di-scroll */
+    #mainNav.navbar-shrink .navbar-brand:hover { color: var(--rp-brown); }
+    #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link:hover { color: var(--rp-gold-dark); }
+    #mainNav.navbar-shrink .navbar-nav .nav-item .nav-link.active { color: var(--rp-gold-dark) !important; }
+}
+/* dropdown Layanan */
+#mainNav .dropdown-menu {
+    --bs-dropdown-link-hover-bg: var(--rp-cream);
+    --bs-dropdown-link-active-bg: var(--rp-brown);
+    --bs-dropdown-link-active-color: #fff;
+    font-size: 0.9rem;
+}
+
+/* ---------- 4. Jumbotron (masthead) ---------- */
+header.masthead {
+    background: linear-gradient(to bottom, rgba(60, 32, 18, 0.55) 0%, rgba(60, 32, 18, 0.55) 100%),
+        url("../assets/img/bg-masthead.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+
+/* ---------- 5. Tentang Kami ---------- */
+.info-box {
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 1rem;
+    color: #fff;
+    padding: 1.5rem;
+}
+.info-box i { color: var(--rp-gold); }
+.map-frame {
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- 6. Formulir ---------- */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rp-gold-dark);
+    box-shadow: 0 0 0 0.2rem rgba(227, 166, 74, 0.3);
+}
+.form-status:empty { display: none; }
+.form-status.alert { margin-bottom: 0; }
+
+/* ---------- 7. Paket Hampers ---------- */
+.hamper-price {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--rp-brown);
+}
+
+/* ---------- 8. Daftar Produk (portfolio) ---------- */
+#portfolio .container-fluid .portfolio-box { background-color: var(--rp-brown); }
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption {
+    background: rgba(74, 41, 23, 0.9);
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-category {
+    font-family: "Poppins", sans-serif;
+}
+#portfolio .container-fluid .portfolio-box .portfolio-box-caption .project-name {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.4rem;
+}
+/* label harga yang selalu terlihat di pojok kiri bawah foto */
+#portfolio .container-fluid .portfolio-box .price-tag {
+    position: absolute;
+    left: 0.75rem;
+    bottom: 0.75rem;
+    background-color: var(--rp-gold);
+    color: var(--rp-brown-dark);
+    font-weight: 600;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 10rem;
+}
+
+/* ---------- 9. Footer ---------- */
+.footer-rp { background-color: var(--rp-brown-dark); color: rgba(255, 255, 255, 0.85); }
+.footer-rp a { color: #fff; text-decoration: none; }
+.footer-rp a:hover { color: var(--rp-gold); }
+.footer-rp hr { border-color: rgba(255, 255, 255, 0.3); opacity: 1; }
