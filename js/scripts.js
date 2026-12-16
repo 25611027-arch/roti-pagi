@@ -8,7 +8,7 @@
 // 
 
 // ====== [DITAMBAHKAN] GANTI dengan URL Web App hasil Deploy Apps Script (berakhiran /exec) ======
-const scriptURL = 'GANTI_DENGAN_URL_WEB_APP_APPS_SCRIPT';
+const scriptURL = 'https://script.google.com/macros/s/AKfycbwMOhIHP7s7Uqz_hcEFqy8z0Nypg_9y2i3qxxkJ0Amtj8COv-rcm3KRUVKUpdrpK0fVuw/exec';
 
 window.addEventListener('DOMContentLoaded', event => {
 
